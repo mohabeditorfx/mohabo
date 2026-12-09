@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MOHABO Cafe - اكتشف عالم القهوة والمشروبات الفاخرة">
+    <title>MOHABO | Luxury Cafe</title>
+    <link rel="stylesheet" href="mohab.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <a href="#home" class="logo">MOHA<span>BO</span><i>.</i></a>
+
+    <nav class="nav" id="nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#menu">المنيو</a>
+        <a href="#special">الأكثر تميزاً</a>
+        <a href="#about">عن MOHABO</a>
+        <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <a href="#menu" class="header-btn">اكتشف المنيو ↗</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة">☰</button>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <div class="eyebrow">
+            <span></span> THE ART OF COFFEE
+        </div>
+
+        <h1>
+            استمتع بلحظتك<br>
+            مع مذاق <span>استثنائي</span>
+        </h1>
+
+        <p>
+            عالم من النكهات الفريدة والمشروبات المحضرة بحب.
+            أهلاً بك في تجربة MOHABO.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#menu" class="gold-btn">اكتشف المنيو <span>←</span></a>
+            <a href="#about" class="text-btn">اكتشف عالمنا</a>
+        </div>
+
+        <div class="hero-note">
+            <div class="note-line"></div>
+            <span>EVERY CUP TELLS A STORY</span>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <div class="image-frame">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1000&q=85" alt="MOHABO Coffee">
+        </div>
+        <div class="floating-label">
+            <span>✦</span>
+            PREMIUM<br>QUALITY
+        </div>
+    </div>
+
+    <div class="hero-number">01 / 04</div>
+</section>
+
+<section class="intro-strip">
+    <span>PREMIUM COFFEE</span>
+    <i>✦</i>
+    <span>FRESH INGREDIENTS</span>
+    <i>✦</i>
+    <span>UNFORGETTABLE TASTE</span>
+    <i>✦</i>
+    <span>MADE WITH LOVE</span>
+</section>
+
+<section class="menu-section section" id="menu">
+    <div class="section-top">
+        <div>
+            <span class="section-label">DISCOVER OUR MENU</span>
+            <h2>قائمة <span>المشروبات</span></h2>
+            <p>اختر مشروبك المفضل من تشكيلتنا المميزة.</p>
+        </div>
+
+        <div class="menu-count">
+            <strong>24+</strong>
+            <span>مشروب مميز</span>
+        </div>
+    </div>
+
+    <div class="menu-tools">
+        <div class="filters" id="filters">
+            <button class="filter active" data-category="all">الكل</button>
+            <button class="filter" data-category="coffee">القهوة</button>
+            <button class="filter" data-category="cold">مشروبات باردة</button>
+            <button class="filter" data-category="hot">مشروبات ساخنة</button>
+            <button class="filter" data-category="juice">العصائر</button>
+            <button class="filter" data-category="shake">ميلك شيك</button>
+        </div>
+
+        <div class="search-box">
+            <input type="search" id="search" placeholder="ابحث عن مشروبك...">
+            <span>⌕</span>
+        </div>
+    </div>
+
+    <div class="menu-grid" id="menu-grid"></div>
+    <p class="no-results" id="no-results">لا توجد مشروبات مطابقة لبحثك.</p>
+</section>
+
+<section class="special-section" id="special">
+    <div class="special-image">
+        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=1000&q=85" alt="Special Cappuccino">
+        <div class="special-stamp">MOHABO<br> SPECIAL</div>
+    </div>
+
+    <div class="special-content">
+        <span class="section-label">OUR SIGNATURE DRINK</span>
+        <h2>طعم مختلف<br>في كل <span>تفصيلة</span></h2>
+        <p>
+            اكتشف مشروباتنا المميزة المحضرة بعناية،
+            باستخدام مكونات مختارة لتمنحك تجربة تستحق التكرار.
+        </p>
+        <a href="#menu" class="gold-btn">استكشف المشروبات ←</a>
+    </div>
+</section>
+
+<section class="experience section" id="about">
+    <div class="experience-heading">
+        <span class="section-label">WHY MOHABO?</span>
+        <h2>نصنع لحظات <span>تُحكى</span></h2>
+        <p>لأن التفاصيل الصغيرة تصنع التجربة الكبيرة.</p>
+    </div>
+
+    <div class="experience-grid">
+        <div class="experience-card">
+            <div class="experience-icon">☕</div>
+            <h3>قهوة مختارة</h3>
+            <p>نهتم بجودة القهوة لنقدم لك مذاقاً مميزاً.</p>
+        </div>
+
+        <div class="experience-card">
+            <div class="experience-icon">✦</div>
+            <h3>مكونات طازجة</h3>
+            <p>نختار المكونات بعناية لكل مشروب.</p>
+        </div>
+
+        <div class="experience-card">
+            <div class="experience-icon">♛</div>
+            <h3>تجربة راقية</h3>
+            <p>كل تفصيلة مصممة لتستمتع بوقتك.</p>
+        </div>
+    </div>
+</section>
+
+<section class="quote-section">
+    <div class="quote-symbol">“</div>
+    <h2>الحياة أجمل مع فنجان قهوة</h2>
+    <p>MOHABO CAFE — YOUR MOMENT, YOUR TASTE.</p>
+</section>
+
+<section class="contact section" id="contact">
+    <span class="section-label">LET'S CONNECT</span>
+    <h2>نحن في <span>انتظارك</span></h2>
+    <p>اجعل MOHABO وجهتك القادمة واستمتع بتجربة مختلفة.</p>
+
+    <a href="https://wa.me/201000000000" class="gold-btn" target="_blank">
+        تواصل معنا عبر واتساب ↗
+    </a>
+</section>
+
+</main>
+
+<footer class="footer">
+    <a href="#home" class="logo">MOHA<span>BO</span><i>.</i></a>
+    <p>صُنع بكل حب لعشاق المذاق المميز.</p>
+    <div class="footer-line"></div>
+    <small>© 2026 MOHABO CAFE. ALL RIGHTS RESERVED.</small>
+</footer>
+
+<script src="mohab.js"></script>
+</body>
+</html>
